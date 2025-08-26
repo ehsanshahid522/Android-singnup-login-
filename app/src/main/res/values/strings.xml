@@ -1,0 +1,14 @@
+<resources>
+    <string name="logo_desc">FixItFair Logo</string>
+    <string name="landing_welcome">Welcome to FixItFair</string>
+    <string name="continue_user">Continue as User</string>
+    <string name="continue_provider">Continue as Service Provider</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="default_web_client_id">your-google-client-id.apps.googleusercontent.com</string>
+    <string name="facebook_app_id">your_facebook_app_id</string>
+    <string name="app_name">FIXIT_FAIRS</string>
+</resources>

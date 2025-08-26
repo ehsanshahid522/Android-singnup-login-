@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "903347668252",
+    "project_id": "fixit-fair",
+    "storage_bucket": "fixit-fair.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:903347668252:android:22e94e5cb0f673ae63a6d9",
+        "android_client_info": {
+          "package_name": "com.example.fixit_fair"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBB4iWgQKbPWQKXUYZO6Ut053Uj9BVdF6w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
